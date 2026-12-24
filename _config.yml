@@ -1,3 +1,6 @@
 title: Pin Maker
 description: A Canva app that turns one set of titles and photos into a pin for every template
 theme: minima
+
+exclude:
+  - NOTES.md

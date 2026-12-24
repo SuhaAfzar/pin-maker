@@ -34,4 +34,4 @@ These terms may be updated. The effective date above shows the latest version. C
 
 ## Contact
 
-Questions about these terms: [your-contact-email]
+Questions about these terms: [suha.afzar@gmail.com]

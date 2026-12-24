@@ -44,4 +44,4 @@ If the app changes how it handles information, this page will be updated before 
 
 ## Contact
 
-Questions about this policy: [your-contact-email]
+Questions about this policy: [suha.afzar@gmail.com]
