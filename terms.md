@@ -2,11 +2,9 @@
 title: Terms of use
 ---
 
-# Terms of use
-
 **Effective date:** December 23, 2026
 
-These terms apply to Pin Creator ("the app"), a Canva app. By using the app, you agree to them.
+These terms apply to Pin Maker ("the app"), a Canva app. By using the app, you agree to them.
 
 ## What the app does
 

@@ -2,11 +2,9 @@
 title: Privacy policy
 ---
 
-# Privacy policy
-
 **Effective date:** December 23, 2026
 
-Pin Creator ("the app") is a Canva app that fills your own Canva templates with titles, photos and other text you enter. This policy explains what happens to that information.
+Pin Maker ("the app") is a Canva app that fills your own Canva templates with titles, photos and other text you enter. This policy explains what happens to that information.
 
 ## The short version
 
