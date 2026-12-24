@@ -4,7 +4,7 @@ title: Support
 
 # Support
 
-Need help with Pin Creator? Most questions are answered below. If yours isn't, email [your-contact-email] with what you tried and what you saw, and a screenshot if you can.
+Need help with Pin Creator? Most questions are answered below. If yours isn't, email [suha.afzar@gmail.com] with what you tried and what you saw, and a screenshot if you can.
 
 ## Getting started
 
@@ -46,4 +46,4 @@ Press Ctrl+Z (Cmd+Z on Mac) until your own text is back, then try again.
 
 ## Contact
 
-Email: [your-contact-email]
+Email: [suha.afzar@gmail.com]
